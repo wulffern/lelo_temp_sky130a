@@ -4,6 +4,8 @@ K {}
 V {}
 S {}
 E {}
+T {dummy} 1540 -240 0 0 0.5 0.5 {}
+T {Current mirror OTA} 550 -860 0 0 0.5 0.5 {}
 N 90 -130 200 -130 {lab=VSS}
 N 130 -810 190 -810 {lab=VDD_1V8}
 N 190 -810 590 -810 {lab=VDD_1V8}
@@ -185,6 +187,10 @@ N 1530 -100 1530 -80 {lab=VDD_1V8}
 N 1470 -130 1490 -130 {lab=VDD_1V8}
 N 1530 -180 1530 -160 {lab=VDD_1V8}
 N 1530 -130 1550 -130 {lab=VDD_1V8}
+N 1720 -300 1720 -280 {lab=VSS}
+N 1660 -330 1680 -330 {lab=VSS}
+N 1720 -380 1720 -360 {lab=VSS}
+N 1720 -330 1740 -330 {lab=VSS}
 C {devices/opin.sym} 930 -380 0 0 {name=p1 lab=VO}
 C {devices/ipin.sym} 750 -530 2 0 {name=p2 lab=VIP}
 C {devices/ipin.sym} 470 -530 2 1 {name=p3 lab=VIN}
@@ -243,12 +249,8 @@ C {devices/lab_pin.sym} 1530 -180 2 0 {name=lfb4 sig_type=std_logic lab=VDD_1V8 
 C {devices/lab_pin.sym} 1530 -80 2 0 {name=lfb5 sig_type=std_logic lab=VDD_1V8 }
 C {devices/lab_pin.sym} 1470 -130 2 1 {name=lfb6 sig_type=std_logic lab=VDD_1V8 }
 C {devices/lab_pin.sym} 1470 -330 2 1 {name=lfb7 sig_type=std_logic lab=VDD_1V8 }
-N 1530 100 1530 120 {lab=VSS}
-N 1470 70 1490 70 {lab=VSS}
-N 1530 20 1530 40 {lab=VSS}
-N 1530 70 1550 70 {lab=VSS}
-C {REY_ATR_SKY130A/REYATR_NCH_4C5F0.sym} 1490 70 0 0 {name=xfill_n_mirr_0}
-C {devices/lab_pin.sym} 1530 20 2 0 {name=lfn1 sig_type=std_logic lab=VSS }
-C {devices/lab_pin.sym} 1530 120 2 0 {name=lfn2 sig_type=std_logic lab=VSS }
-C {devices/lab_pin.sym} 1470 70 2 1 {name=lfn3 sig_type=std_logic lab=VSS }
-C {devices/lab_pin.sym} 1550 70 2 0 {name=lfn4 sig_type=std_logic lab=VSS }
+C {REY_ATR_SKY130A/REYATR_NCH_4C5F0.sym} 1680 -330 0 0 {name=xfill_n_mirr_0}
+C {devices/lab_pin.sym} 1720 -380 2 0 {name=lfn1 sig_type=std_logic lab=VSS }
+C {devices/lab_pin.sym} 1720 -280 2 0 {name=lfn2 sig_type=std_logic lab=VSS }
+C {devices/lab_pin.sym} 1660 -330 2 1 {name=lfn3 sig_type=std_logic lab=VSS }
+C {devices/lab_pin.sym} 1740 -330 2 0 {name=lfn4 sig_type=std_logic lab=VSS }

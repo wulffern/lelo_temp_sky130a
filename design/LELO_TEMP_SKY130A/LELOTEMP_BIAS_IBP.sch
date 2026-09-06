@@ -12,7 +12,8 @@ Two diode connected pmos in series from VDD into VD1.
 With no current VD1 sits near VSS, the stack sees the
 full supply and injects current into the diode branch.
 Once the loop runs VD1 rises, VDD-VD1 falls below the
-two gate-source drops, and the stack turns itself off.} 130 -670 0 0 0.2 0.2 {}
+two gate-source drops, and the stack turns itself off.} 180 -730 0 0 0.2 0.2 {}
+T {dummy} 1230 -370 0 0 0.5 0.5 {}
 N 310 -100 550 -100 {
 lab=VSS}
 N 790 -480 790 -410 {
@@ -136,14 +137,14 @@ N 490 -550 640 -550 {lab=VD1}
 N 950 -360 980 -360 {lab=VR1,R1[4:0]}
 N 940 -320 960 -320 {lab=VSS}
 N 950 -280 980 -280 {lab=R1[4:0],VD2}
-N 1540 -1020 1540 -1000 {lab=VDD_1V8}
-N 1480 -970 1500 -970 {lab=VDD_1V8}
-N 1540 -940 1540 -920 {lab=VDD_1V8}
-N 1540 -970 1560 -970 {lab=VDD_1V8}
-N 1540 -870 1540 -850 {lab=VDD_1V8}
-N 1480 -820 1500 -820 {lab=VDD_1V8}
-N 1540 -790 1540 -770 {lab=VDD_1V8}
-N 1540 -820 1560 -820 {lab=VDD_1V8}
+N 1330 -480 1330 -460 {lab=VDD_1V8}
+N 1270 -430 1290 -430 {lab=VDD_1V8}
+N 1330 -400 1330 -380 {lab=VDD_1V8}
+N 1330 -430 1350 -430 {lab=VDD_1V8}
+N 1330 -330 1330 -310 {lab=VDD_1V8}
+N 1270 -280 1290 -280 {lab=VDD_1V8}
+N 1330 -250 1330 -230 {lab=VDD_1V8}
+N 1330 -280 1350 -280 {lab=VDD_1V8}
 N 490 -970 490 -950 {lab=VDD_1V8}
 N 530 -970 530 -820 {lab=VDD_1V8}
 N 490 -920 530 -920 {lab=VDD_1V8}
@@ -196,13 +197,13 @@ C {REY_ATR_SKY130A/REYATR_RES_36C2F0.sym} 980 -280 1 1 {name=xd3[5:0]}
 C {devices/lab_wire.sym} 950 -360 0 0 {name=p6 sig_type=std_logic lab=VR1,R1[4:0]}
 C {devices/lab_wire.sym} 940 -320 0 0 {name=p10 sig_type=std_logic lab=VSS}
 C {devices/lab_wire.sym} 950 -280 0 0 {name=p11 sig_type=std_logic lab=R1[4:0],VD2}
-C {REY_ATR_SKY130A/REYATR_PCH_2C5F0.sym} 1500 -970 0 0 {name=xfill_p_su[10:0]}
-C {devices/lab_pin.sym} 1540 -1020 2 0 {name=lfsu01 sig_type=std_logic lab=VDD_1V8 }
-C {devices/lab_pin.sym} 1540 -920 2 0 {name=lfsu02 sig_type=std_logic lab=VDD_1V8 }
-C {devices/lab_pin.sym} 1480 -970 2 1 {name=lfsu03 sig_type=std_logic lab=VDD_1V8 }
-C {devices/lab_pin.sym} 1560 -970 2 0 {name=lfsu04 sig_type=std_logic lab=VDD_1V8 }
-C {REY_ATR_SKY130A/REYATR_PCH_4C5F0.sym} 1500 -820 0 0 {name=xfill_p_cc[7:0]}
-C {devices/lab_pin.sym} 1540 -870 2 0 {name=lfcc01 sig_type=std_logic lab=VDD_1V8 }
-C {devices/lab_pin.sym} 1540 -770 2 0 {name=lfcc02 sig_type=std_logic lab=VDD_1V8 }
-C {devices/lab_pin.sym} 1480 -820 2 1 {name=lfcc03 sig_type=std_logic lab=VDD_1V8 }
-C {devices/lab_pin.sym} 1560 -820 2 0 {name=lfcc04 sig_type=std_logic lab=VDD_1V8 }
+C {REY_ATR_SKY130A/REYATR_PCH_2C5F0.sym} 1290 -430 0 0 {name=xfill_p_su[10:0]}
+C {devices/lab_pin.sym} 1330 -480 2 0 {name=lfsu01 sig_type=std_logic lab=VDD_1V8 }
+C {devices/lab_pin.sym} 1330 -380 2 0 {name=lfsu02 sig_type=std_logic lab=VDD_1V8 }
+C {devices/lab_pin.sym} 1270 -430 2 1 {name=lfsu03 sig_type=std_logic lab=VDD_1V8 }
+C {devices/lab_pin.sym} 1350 -430 2 0 {name=lfsu04 sig_type=std_logic lab=VDD_1V8 }
+C {REY_ATR_SKY130A/REYATR_PCH_4C5F0.sym} 1290 -280 0 0 {name=xfill_p_cc[7:0]}
+C {devices/lab_pin.sym} 1330 -330 2 0 {name=lfcc01 sig_type=std_logic lab=VDD_1V8 }
+C {devices/lab_pin.sym} 1330 -230 2 0 {name=lfcc02 sig_type=std_logic lab=VDD_1V8 }
+C {devices/lab_pin.sym} 1270 -280 2 1 {name=lfcc03 sig_type=std_logic lab=VDD_1V8 }
+C {devices/lab_pin.sym} 1350 -280 2 0 {name=lfcc04 sig_type=std_logic lab=VDD_1V8 }

@@ -4,6 +4,10 @@ K {}
 V {}
 S {}
 E {}
+T {Relaxation oscillator 
+based temperature sensor.
+
+} 1070 -280 0 0 0.5 0.5 {}
 N 460 -300 510 -300 {lab=PWRUP_B_1V8}
 N 810 -280 840 -280 {lab=LPI}
 N 840 -300 840 -280 {lab=LPI}
@@ -64,7 +68,7 @@ N 930 -510 980 -510 {lab=#net2}
 N 810 -510 850 -510 {lab=CMPO_A}
 N 890 -470 910 -470 {lab=VSS}
 N 890 -550 910 -550 {lab=VDD_1V8}
-C {cborder/border_xs.sym} 150 -160 0 0 { user="wulff" company="wulff"}
+C {cborder/border_xs.sym} 390 0 0 0 { user="wulff" company="wulff"}
 C {devices/ipin.sym} 100 -700 0 0 {name=p1 lab=VDD_1V8}
 C {devices/ipin.sym} 100 -200 0 0 {name=p2 lab=VSS}
 C {devices/ipin.sym} 100 -300 0 0 {name=p3 lab=PWRUP_1V8}
@@ -75,24 +79,24 @@ C {devices/lab_wire.sym} 840 -320 0 1 {name=p10 sig_type=std_logic lab=IBP_1U[3:
 C {devices/lab_wire.sym} 480 -320 0 0 {name=p5 sig_type=std_logic lab=VDD_1V8}
 C {devices/lab_wire.sym} 480 -260 0 0 {name=p6 sig_type=std_logic lab=VSS}
 C {JNW_TR_SKY130A/JNWTR_IVX1_CV.sym} 110 -300 0 0 {name=x6 }
-C {JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.sym} 110 -160 0 0 {name=xtap_dig_0 }
-C {devices/lab_pin.sym} 110 -180 0 1 {name=l40 sig_type=std_logic lab=VDD_1V8}
-C {devices/lab_pin.sym} 110 -140 0 1 {name=l41 sig_type=std_logic lab=VSS}
-C {JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.sym} 310 -160 0 0 {name=xtap_dig_1 }
-C {devices/lab_pin.sym} 310 -180 0 1 {name=l42 sig_type=std_logic lab=VDD_1V8}
-C {devices/lab_pin.sym} 310 -140 0 1 {name=l43 sig_type=std_logic lab=VSS}
+C {JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.sym} 150 -80 0 0 {name=xtap_dig_0 }
+C {devices/lab_pin.sym} 150 -100 0 1 {name=l40 sig_type=std_logic lab=VDD_1V8}
+C {devices/lab_pin.sym} 150 -60 0 1 {name=l41 sig_type=std_logic lab=VSS}
+C {JNW_TR_SKY130A/JNWTR_TAPCELLB_CV.sym} 530 -80 0 0 {name=xtap_dig_1 }
+C {devices/lab_pin.sym} 530 -100 0 1 {name=l42 sig_type=std_logic lab=VDD_1V8}
+C {devices/lab_pin.sym} 530 -60 0 1 {name=l43 sig_type=std_logic lab=VSS}
 C {devices/lab_pin.sym} 150 -250 0 1 {name=l13 sig_type=std_logic lab=VSS}
 C {devices/lab_pin.sym} 150 -350 0 1 {name=l14 sig_type=std_logic lab=VDD_1V8}
 C {JNW_TR_SKY130A/JNWTR_IVX1_CV.sym} 210 -300 0 0 {name=x2 }
 C {devices/lab_pin.sym} 250 -250 0 1 {name=l1 sig_type=std_logic lab=VSS}
 C {devices/lab_pin.sym} 250 -350 0 1 {name=l2 sig_type=std_logic lab=VDD_1V8}
 C {devices/lab_wire.sym} 430 -280 0 0 {name=p7 sig_type=std_logic lab=PWRUP_N_1V8}
-C {REY_TR_SKY130A/REYTR_ANTX1_CV.sym} 300 -180 0 0 {name=xant_cmpo_a}
-C {devices/lab_wire.sym} 300 -200 0 0 {name=p35 sig_type=std_logic lab=CMPO_A}
-C {devices/lab_wire.sym} 300 -160 0 0 {name=p36 sig_type=std_logic lab=VSS}
-C {REY_TR_SKY130A/REYTR_ANTX1_CV.sym} 380 -180 0 0 {name=xant_cmpo_b}
-C {devices/lab_wire.sym} 380 -200 0 0 {name=p37 sig_type=std_logic lab=CMPO_B}
-C {devices/lab_wire.sym} 380 -160 0 0 {name=p38 sig_type=std_logic lab=VSS}
+C {REY_TR_SKY130A/REYTR_ANTX1_CV.sym} 320 -80 0 0 {name=xant_cmpo_a}
+C {devices/lab_wire.sym} 320 -100 0 0 {name=p35 sig_type=std_logic lab=CMPO_A}
+C {devices/lab_wire.sym} 320 -60 0 0 {name=p36 sig_type=std_logic lab=VSS}
+C {REY_TR_SKY130A/REYTR_ANTX1_CV.sym} 400 -80 0 0 {name=xant_cmpo_b}
+C {devices/lab_wire.sym} 400 -100 0 0 {name=p37 sig_type=std_logic lab=CMPO_B}
+C {devices/lab_wire.sym} 400 -60 0 0 {name=p38 sig_type=std_logic lab=VSS}
 C {devices/lab_wire.sym} 430 -300 0 0 {name=p21 sig_type=std_logic lab=PWRUP_B_1V8}
 C {JNW_TR_SKY130A/JNWTR_NRX1_CV.sym} 980 -740 0 0 {name=x3 }
 C {JNW_TR_SKY130A/JNWTR_NRX1_CV.sym} 980 -510 0 0 {name=x4 }

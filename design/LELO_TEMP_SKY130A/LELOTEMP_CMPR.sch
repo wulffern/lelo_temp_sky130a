@@ -4,6 +4,8 @@ K {}
 V {}
 S {}
 E {}
+T {Two stage comparator} 480 -880 0 0 1 1 {}
+T {Reset switch} 1480 -410 0 0 0.3 0.3 {}
 N 90 -130 200 -130 {lab=VSS}
 N 130 -810 190 -810 {lab=VDD_1V8}
 N 190 -810 590 -810 {lab=VDD_1V8}
@@ -122,6 +124,16 @@ N 1360 -170 1390 -170 {lab=VSS}
 N 1360 -170 1360 -140 {lab=VSS}
 N 1360 -200 1430 -200 {lab=VSS}
 N 1360 -200 1360 -170 {lab=VSS}
+N 1590 -380 1650 -380 {lab=VIP}
+N 1590 -350 1650 -350 {lab=VSS}
+N 1650 -350 1650 -320 {lab=VSS}
+N 1590 -320 1650 -320 {lab=VSS}
+N 1500 -350 1550 -350 {lab=RST}
+N 1590 -280 1650 -280 {lab=VIP}
+N 1590 -250 1650 -250 {lab=VSS}
+N 1650 -250 1650 -220 {lab=VSS}
+N 1590 -220 1650 -220 {lab=VSS}
+N 1500 -250 1550 -250 {lab=PWRUP_N_1V8}
 C {devices/opin.sym} 930 -380 0 0 {name=p1 lab=VO}
 C {devices/ipin.sym} 750 -530 2 0 {name=p2 lab=VIP}
 C {devices/ipin.sym} 470 -530 2 1 {name=p3 lab=VIN}
@@ -154,16 +166,6 @@ C {devices/lab_wire.sym} 490 -300 0 0 {name=p6 sig_type=std_logic lab=VBN1
 }
 C {devices/lab_wire.sym} 750 -310 0 0 {name=p8 sig_type=std_logic lab=VO1
 }
-N 1590 -380 1650 -380 {lab=VIP}
-N 1590 -350 1650 -350 {lab=VSS}
-N 1650 -350 1650 -320 {lab=VSS}
-N 1590 -320 1650 -320 {lab=VSS}
-N 1550 -350 1500 -350 {lab=RST}
-N 1590 -280 1650 -280 {lab=VIP}
-N 1590 -250 1650 -250 {lab=VSS}
-N 1650 -250 1650 -220 {lab=VSS}
-N 1590 -220 1650 -220 {lab=VSS}
-N 1550 -250 1500 -250 {lab=PWRUP_N_1V8}
 C {REY_ATR_SKY130A/REYATR_NCH_2C5F0.sym} 1550 -350 0 0 {name=xg1}
 C {REY_ATR_SKY130A/REYATR_NCH_2C5F0.sym} 1550 -250 0 0 {name=xg4}
 C {devices/lab_wire.sym} 1650 -380 0 0 {name=p30 sig_type=std_logic lab=VIP}
